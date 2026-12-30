@@ -2,10 +2,10 @@
   "name": "codetip",
   "displayName": "CodeTip — 코드 한 줄 설명",
   "description": "HTML과 JavaScript 명령어를 초보자도 이해하기 쉬운 한 줄로 설명합니다.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "publisher": "lsyul1221",
   "license": "MIT",
-  "engines": { "vscode": "^1.85.0" },
+  "engines": { "vscode": "^1.60.0" },
   "activationEvents": ["onLanguage:javascript", "onLanguage:javascriptreact", "onLanguage:html"],
   "main": "./extension.js",
   "categories": ["Programming Languages", "Education"]
